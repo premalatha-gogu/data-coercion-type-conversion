@@ -1,0 +1,61 @@
+                   <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Day 5 – Tony's Café Billing Fix</title>
+  <style>
+    body {
+     font-family:'Poppins', sans-serif;
+     background: linear-gradient(135deg, #2b2d42, #1a1a2e);
+     align-items:center;
+     justify-content:center;
+     color:#fff;
+     min-height:100vh;
+     display:flex;
+     flex-direction:column;
+    }
+    .container{
+        width:300px;
+        background:rgba(255, 255, 255, 0.1);
+        padding:20px 30px;
+        border-radius:10px;
+        border:none;
+        text-align: center; box-shadow: 0 0 10px rgba(255,255,255,0.2);
+    }
+    h1{
+        font-size:23px;
+        color:#ffcc70;
+        margin-bottom:15px;
+
+    }
+    p{
+        font-size:20px;
+        color:pink;
+        margin-bottom:10px;
+    }
+     .para{
+         font-size:20px;
+        color:green;
+        margin-bottom:10px;
+    }
+    
+    </style>
+    </head>
+    <body>
+    <div class="container">
+    <h1>💻Tony's Cafe Billing System</h1>
+    <p>Buggy Total:<span id="conversion"></span></p>
+    <p class="para">Fixed Total:<span id="conversion1"></span></p>
+    </div>
+    <script>
+    let itemprice="200";//string
+    let quantity=50;//number
+    let totalprice = itemprice + quantity;
+    document.getElementById("conversion").textContent= totalprice;
+    let fixedtotal =Number(itemprice) + quantity;
+    document.getElementById("conversion1").textContent= fixedtotal;
+    </script>
+    </body>
+    </html>
+
